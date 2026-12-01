@@ -3775,3 +3775,25 @@
 2026-11-30 02:02:39,615 [INFO] Universe snapshot: 185 صف → snapshot_2026-11-30.jsonl
 2026-11-30 02:02:40,352 [INFO] loaded 17 sector flows for filtering
 2026-11-30 02:02:40,352 [INFO] relative score floor (p65) = 6.11
+2026-12-01 02:01:39,186 [INFO] evaluate_universe: {'evaluated': 184, 'still_pending': 584, 'files_updated': 1}
+2026-12-01 02:01:40,768 [INFO] rebuild_ml_from_universe: {'rows': 26116, 'written': True, 'base_hit_rate_pct': 26.9, 'date_range': '2026-05-10 → 2026-11-25', 'rebuilt_at': '2026-12-01 02:01'}
+2026-12-01 02:01:45,722 [INFO] ML trustability: trusted | use_probability=True
+2026-12-01 02:01:45,849 [INFO] ML model trained V9.2.3: WF_AUC_out=0.571, InSample_AUC=0.525, trust=trusted
+2026-12-01 02:01:57,587 [INFO] Fetching fresh news...
+2026-12-01 02:01:57,587 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-01 02:01:57,721 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-01 02:01:57,743 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-01 02:01:57,763 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-01 02:01:57,763 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-01 02:02:03,595 [WARNING] fetch فشل بعد 3 محاولات: https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A3%D8%B3%D9%87%D9%85&hl=ar&gl=SA&ceid=SA:ar → HTTP Error 429: Too Many Requests
+2026-12-01 02:02:03,595 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-01 02:02:05,897 [INFO]   → 79 خبر
+2026-12-01 02:02:06,397 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-01 02:02:14,963 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-01 02:02:14,964 [INFO] أخبار ذات صلة: 0
+2026-12-01 02:02:14,964 [WARNING] No news fetched — returning empty sentiment
+2026-12-01 02:02:14,965 [INFO] Attempting yfinance earnings fetch...
+2026-12-01 02:02:16,272 [INFO] Falling back to pattern-based estimation
+2026-12-01 02:02:56,064 [INFO] Universe snapshot: 185 صف → snapshot_2026-12-01.jsonl
+2026-12-01 02:02:57,013 [INFO] loaded 17 sector flows for filtering
+2026-12-01 02:02:57,013 [INFO] relative score floor (p65) = 4.50
