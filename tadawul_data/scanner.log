@@ -3864,3 +3864,24 @@
 2026-12-04 02:02:57,666 [INFO] Universe snapshot: 185 صف → snapshot_2026-12-04.jsonl
 2026-12-04 02:02:58,715 [INFO] loaded 17 sector flows for filtering
 2026-12-04 02:02:58,715 [INFO] relative score floor (p60) = 4.82
+2026-12-07 02:01:37,692 [INFO] evaluate_universe: {'evaluated': 185, 'still_pending': 586, 'files_updated': 1}
+2026-12-07 02:01:38,846 [INFO] rebuild_ml_from_universe: {'rows': 26854, 'written': True, 'base_hit_rate_pct': 27.8, 'date_range': '2026-05-10 → 2026-12-01', 'rebuilt_at': '2026-12-07 02:01'}
+2026-12-07 02:01:47,009 [INFO] ML trustability: trusted | use_probability=True
+2026-12-07 02:01:47,123 [INFO] ML model trained V9.2.3: WF_AUC_out=0.556, InSample_AUC=0.492, trust=trusted
+2026-12-07 02:01:58,790 [INFO] Fetching fresh news...
+2026-12-07 02:01:58,790 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-07 02:01:58,998 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-07 02:01:59,029 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-07 02:01:59,056 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-07 02:01:59,056 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-07 02:01:59,514 [INFO]   → 100 خبر
+2026-12-07 02:02:00,015 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-07 02:02:00,542 [INFO]   → 74 خبر
+2026-12-07 02:02:01,042 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-07 02:02:09,870 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-07 02:02:09,871 [INFO] أخبار ذات صلة: 0
+2026-12-07 02:02:09,872 [WARNING] No news fetched — returning empty sentiment
+2026-12-07 02:02:09,872 [INFO] Using cached earnings (196 tickers)
+2026-12-07 02:02:32,692 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-07.jsonl
+2026-12-07 02:02:33,371 [INFO] loaded 17 sector flows for filtering
+2026-12-07 02:02:33,371 [INFO] relative score floor (p60) = 4.50
