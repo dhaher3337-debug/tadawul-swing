@@ -1,12 +1,12 @@
 {
   "trust_level": "trusted",
   "use_ml_probability": true,
-  "auc_out_of_sample": 0.552,
-  "sample_count": 27039,
-  "overfit_gap": 0.126,
+  "auc_out_of_sample": 0.55,
+  "sample_count": 27224,
+  "overfit_gap": 0.128,
   "is_overfit": false,
   "reasons": [
-    "AUC=0.552, samples=27039, no overfit detected"
+    "AUC=0.55, samples=27224, no overfit detected"
   ],
-  "date": "2026-12-08"
+  "date": "2026-12-09"
 }
