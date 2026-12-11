@@ -447,3 +447,4 @@ open_date,close_date,ticker,sector,signal_type,score,mtf_aligned,rsi,adx,mfi,vol
 2026-12-07,2026-12-10,2190,نقل,default,14.6,3,58.6,18.7,68.0,1.2,1.15,0,,0.532,3.1,0.8,-2.35,2.14,3,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0
 2026-12-09,2026-12-10,2110,بتروكيماويات,default,12.53,3,74.8,38.0,83.2,2.0,7.09,0,,0.531,3.35,0.8,-4.38,3.14,1,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0
 2026-12-09,2026-12-10,8280,تأمين,breakout,11.4,3,66.3,16.2,80.6,3.6,0.52,0,,0.533,4.01,0.79,-0.79,2.64,1,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0
+2026-12-10,2026-12-11,2080,مرافق,breakout,12.55,3,62.8,19.0,60.2,3.0,1.72,0,,0.535,2.49,0.8,-0.13,1.52,1,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0

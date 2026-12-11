@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-12-10T02:02:43.066337",
+  "computed_at": "2026-12-11T02:02:13.779141",
   "version": "V9.2.3",
-  "total_trades": 514,
+  "total_trades": 515,
   "active_trades": 10,
   "wins": 83,
-  "losses": 431,
+  "losses": 432,
   "breakeven": 0,
   "win_rate_pct": 16.1,
   "avg_win_pct": 3.83,
   "avg_loss_pct": -1.77,
   "profit_factor": 0.42,
   "expectancy_pct": -0.867,
-  "total_pnl_pct": -445.86,
+  "total_pnl_pct": -446.36,
   "best_trade": {
     "ticker": "4280",
     "pnl": 11.53,
@@ -36,9 +36,9 @@
       "avg_pnl": -0.43
     },
     "breakout": {
-      "total": 241,
+      "total": 242,
       "wins": 39,
-      "win_rate": 16.2,
+      "win_rate": 16.1,
       "avg_pnl": -0.87
     },
     "mean_reversion": {
@@ -80,10 +80,10 @@
       "avg_pnl": -1.11
     },
     "مرافق": {
-      "total": 6,
+      "total": 7,
       "wins": 4,
-      "win_rate": 66.7,
-      "avg_pnl": 2.44
+      "win_rate": 57.1,
+      "avg_pnl": 2.02
     },
     "رعاية صحية": {
       "total": 11,
@@ -174,7 +174,7 @@
       "avg_pnl": 3.61
     },
     "Breakeven Stop (profit protection)": {
-      "total": 264,
+      "total": 265,
       "win_rate": 0.0,
       "avg_pnl": -0.5
     }
@@ -186,8 +186,8 @@
       "avg_pnl": -0.91
     },
     "10-15": {
-      "total": 203,
-      "win_rate": 12.8,
+      "total": 204,
+      "win_rate": 12.7,
       "avg_pnl": -0.86
     },
     "15-20": {

@@ -1,6 +1,15 @@
 {
-  "fetched_at": "2026-12-10T02:02:09.417655",
+  "fetched_at": "2026-12-11T02:01:48.227685",
   "sentiments": {
+    "3040": {
+      "sentiment": "neutral",
+      "score": 0.0,
+      "reason": "lexicon (no API)",
+      "headlines": [
+        "سعر سهم أسمنت القصيم (3040) يخترق هدفنا السعري – توقعات اليوم – 10-12-2026 - FxNewsToday.ae"
+      ],
+      "news_count": 1
+    },
     "1111": {
       "sentiment": "neutral",
       "score": 0.0,
@@ -11,5 +20,5 @@
       "news_count": 1
     }
   },
-  "news_count": 1
+  "news_count": 2
 }
