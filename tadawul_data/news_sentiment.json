@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-11T02:01:48.227685",
+  "fetched_at": "2026-12-14T02:02:08.843322",
   "sentiments": {
-    "3040": {
+    "4020": {
       "sentiment": "neutral",
       "score": 0.0,
       "reason": "lexicon (no API)",
       "headlines": [
-        "سعر سهم أسمنت القصيم (3040) يخترق هدفنا السعري – توقعات اليوم – 10-12-2026 - FxNewsToday.ae"
+        "سعر سهم العقارية (4020) يكتسى باللون الأخضر – توقعات اليوم – 13-12-2026 - FxNewsToday.ae"
       ],
       "news_count": 1
     },
-    "1111": {
+    "6019": {
       "sentiment": "neutral",
       "score": 0.0,
       "reason": "lexicon (no API)",
       "headlines": [
-        "مجموعة تداول (1111) | مباشر - مباشر"
+        "سعر سهم المسار الشامل (6019) يمهد الطريق أمامه للصعود – توقعات اليوم – 13-12-2026 - FxNewsToday.ae"
       ],
       "news_count": 1
     }

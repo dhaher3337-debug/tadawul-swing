@@ -3976,3 +3976,26 @@
 2026-12-11 02:02:11,797 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-11.jsonl
 2026-12-11 02:02:12,235 [INFO] loaded 17 sector flows for filtering
 2026-12-11 02:02:12,235 [INFO] relative score floor (p65) = 5.51
+2026-12-14 02:01:39,360 [INFO] evaluate_universe: {'evaluated': 182, 'still_pending': 580, 'files_updated': 1}
+2026-12-14 02:01:41,078 [INFO] rebuild_ml_from_universe: {'rows': 27770, 'written': True, 'base_hit_rate_pct': 28.0, 'date_range': '2026-05-10 → 2026-12-08', 'rebuilt_at': '2026-12-14 02:01'}
+2026-12-14 02:01:46,607 [INFO] ML trustability: trusted | use_probability=True
+2026-12-14 02:01:46,735 [INFO] ML model trained V9.2.3: WF_AUC_out=0.551, InSample_AUC=0.498, trust=trusted
+2026-12-14 02:01:56,392 [INFO] Fetching fresh news...
+2026-12-14 02:01:56,392 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-14 02:01:56,486 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-14 02:01:56,522 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-14 02:01:56,558 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-14 02:01:56,558 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-14 02:01:57,090 [INFO]   → 100 خبر
+2026-12-14 02:01:57,590 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-14 02:01:57,971 [INFO]   → 71 خبر
+2026-12-14 02:01:58,471 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-14 02:02:08,681 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-14 02:02:08,682 [INFO] أخبار ذات صلة: 2
+2026-12-14 02:02:08,810 [INFO] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 401 Unauthorized"
+2026-12-14 02:02:08,843 [ERROR] Opus sentiment: 401 invalid x-api-key (request_id: req_011Chzo47txRuNAjq5X9TocT, path: /v1/messages, type: authentication_error)
+2026-12-14 02:02:08,843 [INFO] Lexicon sentiment: 2 tickers (بدون API)
+2026-12-14 02:02:08,843 [INFO] Using cached earnings (196 tickers)
+2026-12-14 02:02:39,318 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-14.jsonl
+2026-12-14 02:02:40,151 [INFO] loaded 17 sector flows for filtering
+2026-12-14 02:02:40,151 [INFO] relative score floor (p75) = 7.46
