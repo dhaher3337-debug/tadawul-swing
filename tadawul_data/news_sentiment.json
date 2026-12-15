@@ -1,24 +1,5 @@
 {
-  "fetched_at": "2026-12-14T02:02:08.843322",
-  "sentiments": {
-    "4020": {
-      "sentiment": "neutral",
-      "score": 0.0,
-      "reason": "lexicon (no API)",
-      "headlines": [
-        "سعر سهم العقارية (4020) يكتسى باللون الأخضر – توقعات اليوم – 13-12-2026 - FxNewsToday.ae"
-      ],
-      "news_count": 1
-    },
-    "6019": {
-      "sentiment": "neutral",
-      "score": 0.0,
-      "reason": "lexicon (no API)",
-      "headlines": [
-        "سعر سهم المسار الشامل (6019) يمهد الطريق أمامه للصعود – توقعات اليوم – 13-12-2026 - FxNewsToday.ae"
-      ],
-      "news_count": 1
-    }
-  },
-  "news_count": 2
+  "fetched_at": "2026-12-15T02:02:00.092177",
+  "sentiments": {},
+  "news_count": 0
 }

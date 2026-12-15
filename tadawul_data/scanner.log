@@ -3999,3 +3999,24 @@
 2026-12-14 02:02:39,318 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-14.jsonl
 2026-12-14 02:02:40,151 [INFO] loaded 17 sector flows for filtering
 2026-12-14 02:02:40,151 [INFO] relative score floor (p75) = 7.46
+2026-12-15 02:01:31,277 [INFO] evaluate_universe: {'evaluated': 182, 'still_pending': 580, 'files_updated': 1}
+2026-12-15 02:01:32,397 [INFO] rebuild_ml_from_universe: {'rows': 27952, 'written': True, 'base_hit_rate_pct': 27.9, 'date_range': '2026-05-10 → 2026-12-09', 'rebuilt_at': '2026-12-15 02:01'}
+2026-12-15 02:01:37,585 [INFO] ML trustability: trusted | use_probability=True
+2026-12-15 02:01:37,665 [INFO] ML model trained V9.2.3: WF_AUC_out=0.55, InSample_AUC=0.508, trust=trusted
+2026-12-15 02:01:50,153 [INFO] Fetching fresh news...
+2026-12-15 02:01:50,153 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-15 02:01:50,322 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-15 02:01:50,371 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-15 02:01:50,421 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-15 02:01:50,421 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-15 02:01:51,130 [INFO]   → 100 خبر
+2026-12-15 02:01:51,631 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-15 02:01:52,159 [INFO]   → 74 خبر
+2026-12-15 02:01:52,659 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-15 02:01:59,973 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-15 02:01:59,974 [INFO] أخبار ذات صلة: 0
+2026-12-15 02:02:00,092 [WARNING] No news fetched — returning empty sentiment
+2026-12-15 02:02:00,093 [INFO] Using cached earnings (196 tickers)
+2026-12-15 02:02:21,699 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-15.jsonl
+2026-12-15 02:02:22,182 [INFO] loaded 17 sector flows for filtering
+2026-12-15 02:02:22,182 [INFO] relative score floor (p65) = 4.52

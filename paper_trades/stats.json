@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-12-14T02:02:41.973259",
+  "computed_at": "2026-12-15T02:02:23.682482",
   "version": "V9.2.3",
-  "total_trades": 517,
+  "total_trades": 518,
   "active_trades": 10,
   "wins": 83,
-  "losses": 434,
+  "losses": 435,
   "breakeven": 0,
-  "win_rate_pct": 16.1,
+  "win_rate_pct": 16.0,
   "avg_win_pct": 3.83,
-  "avg_loss_pct": -1.78,
+  "avg_loss_pct": -1.77,
   "profit_factor": 0.41,
-  "expectancy_pct": -0.876,
-  "total_pnl_pct": -452.73,
+  "expectancy_pct": -0.875,
+  "total_pnl_pct": -453.23,
   "best_trade": {
     "ticker": "4280",
     "pnl": 11.53,
@@ -24,7 +24,7 @@
   },
   "by_signal_type": {
     "default": {
-      "total": 169,
+      "total": 170,
       "wins": 21,
       "win_rate": 12.4,
       "avg_pnl": -1.17
@@ -68,10 +68,10 @@
       "avg_pnl": -0.5
     },
     "تأمين": {
-      "total": 55,
+      "total": 56,
       "wins": 11,
-      "win_rate": 20.0,
-      "avg_pnl": -0.95
+      "win_rate": 19.6,
+      "avg_pnl": -0.94
     },
     "زراعة وأغذية": {
       "total": 73,
@@ -174,15 +174,15 @@
       "avg_pnl": 3.61
     },
     "Breakeven Stop (profit protection)": {
-      "total": 266,
+      "total": 267,
       "win_rate": 0.0,
       "avg_pnl": -0.5
     }
   },
   "by_score_bucket": {
     "0-10": {
-      "total": 242,
-      "win_rate": 17.4,
+      "total": 243,
+      "win_rate": 17.3,
       "avg_pnl": -0.93
     },
     "10-15": {
@@ -230,10 +230,10 @@
     },
     {
       "ticker": "8250",
-      "total": 3,
+      "total": 4,
       "wins": 1,
-      "win_rate": 33.3,
-      "avg_pnl": -0.97
+      "win_rate": 25.0,
+      "avg_pnl": -0.85
     },
     {
       "ticker": "2320",
