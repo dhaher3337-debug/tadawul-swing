@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-12-15T02:02:23.682482",
+  "computed_at": "2026-12-16T02:02:41.226115",
   "version": "V9.2.3",
-  "total_trades": 518,
+  "total_trades": 519,
   "active_trades": 10,
   "wins": 83,
-  "losses": 435,
+  "losses": 436,
   "breakeven": 0,
   "win_rate_pct": 16.0,
   "avg_win_pct": 3.83,
   "avg_loss_pct": -1.77,
   "profit_factor": 0.41,
-  "expectancy_pct": -0.875,
-  "total_pnl_pct": -453.23,
+  "expectancy_pct": -0.874,
+  "total_pnl_pct": -453.73,
   "best_trade": {
     "ticker": "4280",
     "pnl": 11.53,
@@ -36,9 +36,9 @@
       "avg_pnl": -0.43
     },
     "breakout": {
-      "total": 242,
+      "total": 243,
       "wins": 39,
-      "win_rate": 16.1,
+      "win_rate": 16.0,
       "avg_pnl": -0.87
     },
     "mean_reversion": {
@@ -56,10 +56,10 @@
       "avg_pnl": -1.26
     },
     "بتروكيماويات": {
-      "total": 123,
+      "total": 124,
       "wins": 19,
-      "win_rate": 15.4,
-      "avg_pnl": -0.84
+      "win_rate": 15.3,
+      "avg_pnl": -0.83
     },
     "صناعية": {
       "total": 40,
@@ -174,15 +174,15 @@
       "avg_pnl": 3.61
     },
     "Breakeven Stop (profit protection)": {
-      "total": 267,
+      "total": 268,
       "win_rate": 0.0,
       "avg_pnl": -0.5
     }
   },
   "by_score_bucket": {
     "0-10": {
-      "total": 243,
-      "win_rate": 17.3,
+      "total": 244,
+      "win_rate": 17.2,
       "avg_pnl": -0.93
     },
     "10-15": {
@@ -486,6 +486,13 @@
       "wins": 0,
       "win_rate": 0.0,
       "avg_pnl": -0.5
+    },
+    {
+      "ticker": "2090",
+      "total": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "avg_pnl": -1.5
     },
     {
       "ticker": "4264",

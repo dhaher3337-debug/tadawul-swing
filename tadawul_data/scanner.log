@@ -4020,3 +4020,28 @@
 2026-12-15 02:02:21,699 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-15.jsonl
 2026-12-15 02:02:22,182 [INFO] loaded 17 sector flows for filtering
 2026-12-15 02:02:22,182 [INFO] relative score floor (p65) = 4.52
+2026-12-16 02:01:38,535 [INFO] evaluate_universe: {'evaluated': 182, 'still_pending': 580, 'files_updated': 1}
+2026-12-16 02:01:39,750 [INFO] rebuild_ml_from_universe: {'rows': 28134, 'written': True, 'base_hit_rate_pct': 27.8, 'date_range': '2026-05-10 → 2026-12-10', 'rebuilt_at': '2026-12-16 02:01'}
+2026-12-16 02:01:42,814 [INFO] ML trustability: trusted | use_probability=True
+2026-12-16 02:01:42,911 [INFO] ML model trained V9.2.3: WF_AUC_out=0.551, InSample_AUC=0.503, trust=trusted
+2026-12-16 02:01:51,864 [INFO] Fetching fresh news...
+2026-12-16 02:01:51,864 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-16 02:01:56,948 [WARNING] fetch فشل بعد 3 محاولات: https://www.argaam.com/ar/rss/saudi → HTTP Error 404: Not Found
+2026-12-16 02:01:56,948 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-16 02:02:01,973 [WARNING] fetch فشل بعد 3 محاولات: https://www.argaam.com/ar/rss/tasi → HTTP Error 404: Not Found
+2026-12-16 02:02:01,974 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-16 02:02:07,684 [WARNING] fetch فشل بعد 3 محاولات: https://www.argaam.com/en/rss/saudi → HTTP Error 404: Not Found
+2026-12-16 02:02:07,684 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-16 02:02:07,684 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-16 02:02:08,216 [INFO]   → 100 خبر
+2026-12-16 02:02:08,716 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-16 02:02:09,114 [INFO]   → 76 خبر
+2026-12-16 02:02:09,614 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-16 02:02:16,701 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-16 02:02:16,702 [INFO] أخبار ذات صلة: 0
+2026-12-16 02:02:16,702 [WARNING] No news fetched — returning empty sentiment
+2026-12-16 02:02:16,703 [INFO] Attempting yfinance earnings fetch...
+2026-12-16 02:02:17,541 [INFO] Falling back to pattern-based estimation
+2026-12-16 02:02:39,333 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-16.jsonl
+2026-12-16 02:02:39,895 [INFO] loaded 17 sector flows for filtering
+2026-12-16 02:02:39,896 [INFO] relative score floor (p65) = 4.10

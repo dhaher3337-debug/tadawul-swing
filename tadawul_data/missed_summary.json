@@ -1,26 +1,5 @@
 {
   "by_date": {
-    "2026-11-04": {
-      "date": "2026-11-04",
-      "top_gainers_count": 10,
-      "caught_count": 3,
-      "missed_count": 7,
-      "catch_rate_pct": 30.0,
-      "missed_tickers": [
-        "2287",
-        "4142",
-        "6070",
-        "4017",
-        "4018",
-        "4300",
-        "8012"
-      ],
-      "caught_tickers": [
-        "2190",
-        "4327",
-        "2320"
-      ]
-    },
     "2026-11-05": {
       "date": "2026-11-05",
       "top_gainers_count": 10,
@@ -629,6 +608,27 @@
         "2090",
         "4280"
       ]
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "top_gainers_count": 10,
+      "caught_count": 3,
+      "missed_count": 7,
+      "catch_rate_pct": 30.0,
+      "missed_tickers": [
+        "6014",
+        "7200",
+        "6019",
+        "2140",
+        "1213",
+        "1304",
+        "2282"
+      ],
+      "caught_tickers": [
+        "7211",
+        "6013",
+        "1210"
+      ]
     }
   },
   "lifetime": {
@@ -637,7 +637,7 @@
     "total_caught": 100,
     "total_missed": 200,
     "lifetime_catch_rate_pct": 33.3,
-    "last_updated": "2026-12-15T02:02:22.228423"
+    "last_updated": "2026-12-16T02:02:39.904868"
   },
   "recurring_misses": [
     {
@@ -657,6 +657,10 @@
       "count": 15
     },
     {
+      "ticker": "7200",
+      "count": 14
+    },
+    {
       "ticker": "4005",
       "count": 14
     },
@@ -673,17 +677,13 @@
       "count": 14
     },
     {
-      "ticker": "7200",
-      "count": 13
-    },
-    {
       "ticker": "8010",
       "count": 13
     }
   ],
   "miss_cases": {
     "unforeseeable": 372,
-    "out_of_universe": 690,
+    "out_of_universe": 697,
     "predictable_miss": 13
   }
 }
