@@ -1,186 +1,81 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "model": "rules_filter_v2_4",
   "version": "V9.2.4",
   "no_ai": true,
   "filter_mode": "deterministic",
   "market_outlook": "محايد",
-  "market_comment": "وضع No-API V9.2.4. تم تطبيق 23 قواعد إقصاء صارمة. نجح 1/9 مرشح. عتبة score نسبية (أعلى 35% من مرشحي اليوم) + منع مطاردة القفزات.",
+  "market_comment": "وضع No-API V9.2.4. تم تطبيق 23 قواعد إقصاء صارمة. نجح 0/7 مرشح. عتبة score نسبية (أعلى 25% من مرشحي اليوم) + منع مطاردة القفزات.",
   "sector_analysis": "تحليل قطاعي يتطلب AI - معطّل في وضع rules_filter",
   "global_impact": "غير متاح في وضع rules_filter",
   "catch_up_opportunities": "غير متاح في وضع rules_filter",
-  "picks": [
-    {
-      "ticker": "6013",
-      "close": 66.6,
-      "change": 2.7,
-      "score": 6.8,
-      "base_score": 6.18,
-      "ml_probability": 0.535,
-      "expected_value_pct": 4.64,
-      "risk_reward": 2.18,
-      "reasons": [
-        "OBV صاعد",
-        "حجم 3.7×",
-        "اختراق +2.7%",
-        "ابتلاع صاعد",
-        "ADX قوي (30)",
-        "فيبو 61.8%",
-        "⚠️ أسبوعي هابط",
-        "إجماع 6 (+1.8)",
-        "MTF 2/3 صاعد"
-      ],
-      "signals": [
-        "obv",
-        "volume_surge",
-        "breakout",
-        "candle_pattern",
-        "adx",
-        "fibonacci"
-      ],
-      "sector": "زراعة وأغذية",
-      "rsi": 50.4,
-      "adx": 29.7,
-      "mfi": 77.2,
-      "cmf": -0.232,
-      "stoch_rsi": 84.8,
-      "fib_pos": 0.64,
-      "rs_vs_tasi": 1.0,
-      "volume_ratio": 3.7,
-      "vwap_diff": 2.0,
-      "weekly_trend": "هابط",
-      "supertrend_dir": -1,
-      "stop": 63.27,
-      "target1": 72.19,
-      "target2": 76.38,
-      "atr": 2.8,
-      "feature_snapshot": {
-        "rsi": 50.36318147209415,
-        "stoch_rsi_k": 84.84770435318465,
-        "macd_hist": 0.6258309708034009,
-        "bb_pct": 0.7912061265444957,
-        "bb_width": 0.10193666639237796,
-        "adx": 29.71744962324294,
-        "di_plus": 25.77340014895352,
-        "di_minus": 19.552334588943694,
-        "mfi": 77.23996180261543,
-        "cmf": -0.23156676637204135,
-        "fib_pos": 0.6354675840980892,
-        "supertrend_dir": -1.0,
-        "weekly_trend": -1.0,
-        "rs_vs_tasi": 1.0,
-        "vol_ratio": 3.6993102996653238,
-        "vwap_diff_pct": 2.047015253631191,
-        "dist_from_sma20_pct": 2.9684581772982916,
-        "dist_from_sma50_pct": -3.9279911938409793,
-        "obv_vs_ma_pct": 34.178947006455495
-      },
-      "mtf_aligned": 2,
-      "mtf_available": 3,
-      "mtf_multiplier": 1.1,
-      "mtf_daily_score": 0.24,
-      "mtf_h4_score": 0.532,
-      "mtf_h1_score": -0.179,
-      "news_sentiment": "no_news",
-      "news_score": 0,
-      "news_multiplier": 1.0,
-      "news_headlines": [],
-      "news_reason": "",
-      "earnings_multiplier": 1.0,
-      "earnings_message": null,
-      "power_score": 0,
-      "power_classification": "NONE",
-      "power_direction": "NONE",
-      "power_breakdown": {},
-      "power_emoji": "",
-      "power_breakout_level": 0.0,
-      "power_targets": {},
-      "sector_flow": -119230000.0,
-      "signal_type": "breakout",
-      "action": "شراء",
-      "confidence": 55,
-      "reason": "إجماع 6 إشارات: OBV + حجم + اختراق + شموع + ADX | weekly=هابط لكن إجماع 6 إشارات قوي - مقبول بحذر",
-      "target": 72.19,
-      "holding_days": 3,
-      "risk_level": "مرتفع",
-      "rules_check": "EV=+4.64%✓ | RR=1:2.18✓ | weekly=هابط✓ | score=6.8✓",
-      "composite_score": 0.5586,
-      "warnings": [
-        "weekly=هابط لكن إجماع 6 إشارات قوي - مقبول بحذر"
-      ]
-    }
-  ],
+  "picks": [],
   "rejected_candidates": [
     {
-      "ticker": "7211",
+      "ticker": "2150",
       "reasons": [
-        "ADX=19.4 (< 20.0)"
-      ]
-    },
-    {
-      "ticker": "7203",
-      "reasons": [
-        "إشارات=4 (< 5)",
+        "ADX=17.4 (< 20.0)",
         "vol_ratio=0.70× < 0.8 (سيولة ضعيفة)"
-      ]
-    },
-    {
-      "ticker": "6020",
-      "reasons": [
-        "vol_ratio=0.30× < 0.8 (سيولة ضعيفة)"
-      ]
-    },
-    {
-      "ticker": "4300",
-      "reasons": [
-        "score=4.0 ضمن أدنى مرشحي اليوم (< عتبة 4.1)",
-        "vol_ratio=0.50× < 0.8 (سيولة ضعيفة)"
-      ]
-    },
-    {
-      "ticker": "1210",
-      "reasons": [
-        "score=3.8 ضمن أدنى مرشحي اليوم (< عتبة 4.1)"
-      ]
-    },
-    {
-      "ticker": "4250",
-      "reasons": [
-        "score=3.4 ضمن أدنى مرشحي اليوم (< عتبة 4.1)"
-      ]
-    },
-    {
-      "ticker": "4323",
-      "reasons": [
-        "score=3.3 ضمن أدنى مرشحي اليوم (< عتبة 4.1)",
-        "vol_ratio=0.40× < 0.8 (سيولة ضعيفة)"
       ]
     },
     {
       "ticker": "8300",
       "reasons": [
-        "score=3.1 ضمن أدنى مرشحي اليوم (< عتبة 4.1)",
-        "vol_ratio=0.50× < 0.8 (سيولة ضعيفة)"
+        "vol_ratio=0.40× < 0.8 (سيولة ضعيفة)"
+      ]
+    },
+    {
+      "ticker": "1210",
+      "reasons": [
+        "score=4.1 ضمن أدنى مرشحي اليوم (< عتبة 5.8)",
+        "vol_ratio=0.40× < 0.8 (سيولة ضعيفة)"
+      ]
+    },
+    {
+      "ticker": "4300",
+      "reasons": [
+        "score=4.0 ضمن أدنى مرشحي اليوم (< عتبة 5.8)",
+        "vol_ratio=0.40× < 0.8 (سيولة ضعيفة)"
+      ]
+    },
+    {
+      "ticker": "4250",
+      "reasons": [
+        "score=3.4 ضمن أدنى مرشحي اليوم (< عتبة 5.8)"
+      ]
+    },
+    {
+      "ticker": "2110",
+      "reasons": [
+        "score=3.2 ضمن أدنى مرشحي اليوم (< عتبة 5.8)",
+        "MTF aligned=0.0/3.0 ضعيف",
+        "vol_ratio=0.30× < 0.8 (سيولة ضعيفة)"
+      ]
+    },
+    {
+      "ticker": "8280",
+      "reasons": [
+        "score=3.1 ضمن أدنى مرشحي اليوم (< عتبة 5.8)"
       ]
     }
   ],
   "stats": {
-    "total_candidates": 9,
-    "passed": 1,
-    "rejected": 8,
-    "picks_selected": 1,
-    "avg_composite_score": 0.559,
-    "avg_picks_ev": 4.64,
+    "total_candidates": 7,
+    "passed": 0,
+    "rejected": 7,
+    "picks_selected": 0,
+    "avg_composite_score": 0,
+    "avg_picks_ev": 0,
     "rejection_reasons": {
       "ADX": 1,
-      "إشارات": 1,
       "vol_ratio": 5,
-      "score": 5
+      "score": 5,
+      "MTF": 1
     }
   },
   "weight_suggestions": {},
-  "learning_notes": "V9.2.4 الفلتر المُشدّد: نجح 1 وفشل 8. متوسط composite=0.559, متوسط EV picks=4.64%. أكثر أسباب الرفض: [('vol_ratio', 5), ('score', 5), ('ADX', 1)]",
+  "learning_notes": "V9.2.4 الفلتر المُشدّد: نجح 0 وفشل 7. متوسط composite=0, متوسط EV picks=0%. أكثر أسباب الرفض: [('vol_ratio', 5), ('score', 5), ('ADX', 1)]",
   "missed_analysis": "تحليل الفرص الضائعة يتم في missed_opportunities.py",
-  "risks_to_watch": "6013: weekly=هابط لكن إجماع 6 إشارات قوي - مقبول بحذر",
+  "risks_to_watch": "لا توجد تحذيرات حرجة في picks",
   "fallback_reason": "known bad API key (cached 401)"
 }

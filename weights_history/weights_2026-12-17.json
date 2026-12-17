@@ -1,0 +1,21 @@
+{
+  "rsi": 1.009328,
+  "stoch_rsi": 1.039974,
+  "macd": 0.9736075000000001,
+  "bollinger": 1.8945794999999999,
+  "obv": 0.8766945,
+  "vwap": 1.081167,
+  "volume_surge": 1.2766845,
+  "sma_cross": 1.5978705000000002,
+  "breakout": 1.8446305,
+  "candle_pattern": 0.963757,
+  "oil_correlation": 0.7427675,
+  "adx": 1.7124945,
+  "supertrend": 0.2950576413257565,
+  "ichimoku": 0.9290315,
+  "mfi": 0.929529,
+  "cmf": 0.974901,
+  "fibonacci": 0.8868435,
+  "relative_strength": 1.156787,
+  "weekly_trend": 1.3186734999999998
+}
