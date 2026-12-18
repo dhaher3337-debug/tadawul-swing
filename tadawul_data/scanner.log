@@ -4067,3 +4067,25 @@
 2026-12-17 02:02:50,198 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-17.jsonl
 2026-12-17 02:02:51,039 [INFO] loaded 17 sector flows for filtering
 2026-12-17 02:02:51,040 [INFO] relative score floor (p75) = 5.82
+2026-12-18 02:01:39,115 [INFO] evaluate_universe: {'evaluated': 182, 'still_pending': 581, 'files_updated': 1}
+2026-12-18 02:01:40,863 [INFO] rebuild_ml_from_universe: {'rows': 28497, 'written': True, 'base_hit_rate_pct': 27.5, 'date_range': '2026-05-10 → 2026-12-14', 'rebuilt_at': '2026-12-18 02:01'}
+2026-12-18 02:01:45,635 [INFO] ML trustability: unreliable | use_probability=False
+2026-12-18 02:01:45,763 [INFO] ML model trained V9.2.3: WF_AUC_out=0.545, InSample_AUC=0.507, trust=unreliable
+2026-12-18 02:01:45,764 [INFO] weight suggestions skipped: trust=unreliable
+2026-12-18 02:01:58,969 [INFO] Fetching fresh news...
+2026-12-18 02:01:58,969 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-18 02:01:59,118 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-18 02:01:59,169 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-18 02:01:59,219 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-18 02:01:59,219 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-18 02:01:59,822 [INFO]   → 100 خبر
+2026-12-18 02:02:00,322 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-18 02:02:01,208 [INFO]   → 69 خبر
+2026-12-18 02:02:01,708 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-18 02:02:08,879 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-18 02:02:08,881 [INFO] أخبار ذات صلة: 0
+2026-12-18 02:02:08,881 [WARNING] No news fetched — returning empty sentiment
+2026-12-18 02:02:08,881 [INFO] Using cached earnings (196 tickers)
+2026-12-18 02:03:00,016 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-18.jsonl
+2026-12-18 02:03:00,846 [INFO] loaded 17 sector flows for filtering
+2026-12-18 02:03:00,846 [INFO] relative score floor (p75) = 3.48
