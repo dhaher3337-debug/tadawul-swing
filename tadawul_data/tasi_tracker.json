@@ -1048,40 +1048,40 @@
   "ml_predictions_record": [],
   "signal_accuracy_universe": {
     "stoch_rsi": {
-      "triggered": 1757,
+      "triggered": 1758,
       "hit": 571,
-      "miss": 1186,
-      "rate": 0.325
+      "miss": 1187,
+      "rate": 0.3248
     },
     "fibonacci": {
-      "triggered": 5552,
-      "hit": 1487,
-      "miss": 4065,
-      "rate": 0.2678
+      "triggered": 5579,
+      "hit": 1489,
+      "miss": 4090,
+      "rate": 0.2669
     },
     "obv": {
-      "triggered": 12525,
-      "hit": 3388,
-      "miss": 9137,
-      "rate": 0.2705
+      "triggered": 12597,
+      "hit": 3395,
+      "miss": 9202,
+      "rate": 0.2695
     },
     "weekly_trend": {
-      "triggered": 7698,
-      "hit": 2203,
-      "miss": 5495,
-      "rate": 0.2862
+      "triggered": 7724,
+      "hit": 2205,
+      "miss": 5519,
+      "rate": 0.2855
     },
     "mfi": {
-      "triggered": 3113,
+      "triggered": 3120,
       "hit": 918,
-      "miss": 2195,
-      "rate": 0.2949
+      "miss": 2202,
+      "rate": 0.2942
     },
     "adx": {
-      "triggered": 5481,
-      "hit": 1500,
-      "miss": 3981,
-      "rate": 0.2737
+      "triggered": 5498,
+      "hit": 1501,
+      "miss": 3997,
+      "rate": 0.273
     },
     "relative_strength": {
       "triggered": 5377,
@@ -1090,64 +1090,64 @@
       "rate": 0.2918
     },
     "vwap": {
-      "triggered": 11269,
-      "hit": 2977,
-      "miss": 8292,
-      "rate": 0.2642
+      "triggered": 11382,
+      "hit": 2985,
+      "miss": 8397,
+      "rate": 0.2623
     },
     "ichimoku": {
-      "triggered": 5495,
-      "hit": 1558,
-      "miss": 3937,
-      "rate": 0.2835
+      "triggered": 5522,
+      "hit": 1561,
+      "miss": 3961,
+      "rate": 0.2827
     },
     "breakout": {
-      "triggered": 2748,
+      "triggered": 2751,
       "hit": 1075,
-      "miss": 1673,
-      "rate": 0.3912
+      "miss": 1676,
+      "rate": 0.3908
     },
     "bollinger": {
-      "triggered": 6539,
-      "hit": 1850,
-      "miss": 4689,
-      "rate": 0.2829
+      "triggered": 6609,
+      "hit": 1856,
+      "miss": 4753,
+      "rate": 0.2808
     },
     "cmf": {
-      "triggered": 3583,
-      "hit": 951,
-      "miss": 2632,
-      "rate": 0.2654
+      "triggered": 3620,
+      "hit": 955,
+      "miss": 2665,
+      "rate": 0.2638
     },
     "rsi": {
-      "triggered": 6126,
-      "hit": 1789,
-      "miss": 4337,
-      "rate": 0.292
+      "triggered": 6160,
+      "hit": 1792,
+      "miss": 4368,
+      "rate": 0.2909
     },
     "volume_surge": {
-      "triggered": 2590,
+      "triggered": 2599,
       "hit": 887,
-      "miss": 1703,
-      "rate": 0.3425
+      "miss": 1712,
+      "rate": 0.3413
     },
     "macd": {
-      "triggered": 1075,
+      "triggered": 1076,
       "hit": 308,
-      "miss": 767,
-      "rate": 0.2865
+      "miss": 768,
+      "rate": 0.2862
     },
     "sma_cross": {
-      "triggered": 281,
-      "hit": 79,
+      "triggered": 282,
+      "hit": 80,
       "miss": 202,
-      "rate": 0.2811
+      "rate": 0.2837
     },
     "candle_pattern": {
-      "triggered": 984,
+      "triggered": 986,
       "hit": 269,
-      "miss": 715,
-      "rate": 0.2734
+      "miss": 717,
+      "rate": 0.2728
     },
     "oil_correlation": {
       "triggered": 2116,
