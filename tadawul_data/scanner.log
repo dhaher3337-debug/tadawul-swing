@@ -4133,3 +4133,50 @@
 2026-12-22 02:02:43,303 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-22.jsonl
 2026-12-22 02:02:44,139 [INFO] loaded 17 sector flows for filtering
 2026-12-22 02:02:44,139 [INFO] relative score floor (p75) = 7.51
+2026-12-23 02:01:54,867 [INFO] evaluate_universe: {'evaluated': 182, 'still_pending': 581, 'files_updated': 1}
+2026-12-23 02:01:56,155 [INFO] rebuild_ml_from_universe: {'rows': 29043, 'written': True, 'base_hit_rate_pct': 27.2, 'date_range': '2026-05-10 → 2026-12-17', 'rebuilt_at': '2026-12-23 02:01'}
+2026-12-23 02:01:57,437 [WARNING] Crumb fetch rate-limited (HTTP 429), continuing without crumb
+2026-12-23 02:02:00,736 [INFO] ML trustability: unreliable | use_probability=False
+2026-12-23 02:02:00,833 [INFO] ML model trained V9.2.3: WF_AUC_out=0.528, InSample_AUC=0.534, trust=unreliable
+2026-12-23 02:02:00,833 [INFO] weight suggestions skipped: trust=unreliable
+2026-12-23 02:02:09,650 [INFO] Fetching fresh news...
+2026-12-23 02:02:09,650 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2026-12-23 02:02:15,257 [WARNING] fetch فشل بعد 3 محاولات: https://www.argaam.com/ar/rss/saudi → HTTP Error 404: Not Found
+2026-12-23 02:02:15,257 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2026-12-23 02:02:20,261 [WARNING] fetch فشل بعد 3 محاولات: https://www.argaam.com/ar/rss/tasi → HTTP Error 404: Not Found
+2026-12-23 02:02:20,261 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2026-12-23 02:02:25,280 [WARNING] fetch فشل بعد 3 محاولات: https://www.argaam.com/en/rss/saudi → HTTP Error 404: Not Found
+2026-12-23 02:02:25,280 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2026-12-23 02:02:25,280 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2026-12-23 02:02:48,152 [WARNING] fetch فشل بعد 3 محاولات: https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A3%D8%B3%D9%87%D9%85&hl=ar&gl=SA&ceid=SA:ar → HTTP Error 503: Service Unavailable
+2026-12-23 02:02:48,152 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2026-12-23 02:03:13,924 [WARNING] fetch فشل بعد 3 محاولات: https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20%D8%B4%D8%B1%D9%83%D8%A9%20%D8%AA%D8%AF%D8%A7%D9%88%D9%84&hl=ar&gl=SA&ceid=SA:ar → HTTP Error 503: Service Unavailable
+2026-12-23 02:03:13,924 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2026-12-23 02:03:22,426 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2026-12-23 02:03:22,426 [INFO] أخبار ذات صلة: 0
+2026-12-23 02:03:22,427 [WARNING] No news fetched — returning empty sentiment
+2026-12-23 02:03:22,431 [INFO] Attempting yfinance earnings fetch...
+2026-12-23 02:03:22,555 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:22,684 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:22,765 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:22,858 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:22,941 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,028 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,120 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,210 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,297 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,391 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,477 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,564 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,647 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,731 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,818 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,904 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:23,984 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:24,073 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:24,164 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:24,257 [ERROR] HTTP Error 401: {"finance":{"result":null,"error":{"code":"Unauthorized","description":"Invalid Crumb"}}}
+2026-12-23 02:03:24,257 [INFO] Falling back to pattern-based estimation
+2026-12-23 02:03:44,609 [INFO] Universe snapshot: 182 صف → snapshot_2026-12-23.jsonl
+2026-12-23 02:03:45,147 [INFO] loaded 17 sector flows for filtering
+2026-12-23 02:03:45,147 [INFO] relative score floor (p65) = 5.68
