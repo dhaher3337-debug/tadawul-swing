@@ -1,15 +1,6 @@
 {
-  "fetched_at": "2026-12-24T02:02:06.116561",
+  "fetched_at": "2026-12-25T02:02:14.135409",
   "sentiments": {
-    "7010": {
-      "sentiment": "neutral",
-      "score": 0.0,
-      "reason": "lexicon (no API)",
-      "headlines": [
-        "سهم stc السعودية 7010 عند 41.12 ريال في 23 ديسمبر 2026: تحليل الأداء وتوقعات الأسبوع المقبل - Markets.com"
-      ],
-      "news_count": 1
-    },
     "2020": {
       "sentiment": "neutral",
       "score": 0.0,
@@ -20,5 +11,5 @@
       "news_count": 1
     }
   },
-  "news_count": 2
+  "news_count": 1
 }
