@@ -1,6 +1,15 @@
 {
-  "fetched_at": "2026-12-25T02:02:14.135409",
+  "fetched_at": "2026-12-28T02:02:01.224236",
   "sentiments": {
+    "7203": {
+      "sentiment": "neutral",
+      "score": 0.0,
+      "reason": "lexicon (no API)",
+      "headlines": [
+        "الاربعاء .. إدراج وبدء تداول أسهم شركة علم بالرمز 7203 وحدود التذبذب السعرية اليومية +/- 30% - صحيفة مال"
+      ],
+      "news_count": 1
+    },
     "2020": {
       "sentiment": "neutral",
       "score": 0.0,
@@ -11,5 +20,5 @@
       "news_count": 1
     }
   },
-  "news_count": 1
+  "news_count": 2
 }

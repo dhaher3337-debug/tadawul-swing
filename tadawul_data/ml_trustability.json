@@ -1,12 +1,12 @@
 {
   "trust_level": "unreliable",
   "use_ml_probability": false,
-  "auc_out_of_sample": 0.521,
-  "sample_count": 29407,
-  "overfit_gap": 0.155,
+  "auc_out_of_sample": 0.544,
+  "sample_count": 29589,
+  "overfit_gap": 0.132,
   "is_overfit": false,
   "reasons": [
-    "AUC out-of-sample=0.521 < 0.55"
+    "AUC out-of-sample=0.544 < 0.55"
   ],
-  "date": "2026-12-25"
+  "date": "2026-12-28"
 }
