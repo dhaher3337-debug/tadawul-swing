@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-12-29T02:02:36.905480",
+  "computed_at": "2026-12-30T02:02:31.195218",
   "version": "V9.2.3",
-  "total_trades": 549,
+  "total_trades": 551,
   "active_trades": 10,
   "wins": 85,
-  "losses": 464,
+  "losses": 466,
   "breakeven": 0,
-  "win_rate_pct": 15.5,
+  "win_rate_pct": 15.4,
   "avg_win_pct": 3.82,
-  "avg_loss_pct": -1.78,
+  "avg_loss_pct": -1.79,
   "profit_factor": 0.39,
-  "expectancy_pct": -0.909,
-  "total_pnl_pct": -499.17,
+  "expectancy_pct": -0.925,
+  "total_pnl_pct": -509.51,
   "best_trade": {
     "ticker": "4280",
     "pnl": 11.53,
@@ -24,10 +24,10 @@
   },
   "by_signal_type": {
     "default": {
-      "total": 176,
+      "total": 177,
       "wins": 21,
       "win_rate": 11.9,
-      "avg_pnl": -1.24
+      "avg_pnl": -1.26
     },
     "support_bounce": {
       "total": 82,
@@ -42,10 +42,10 @@
       "avg_pnl": -0.91
     },
     "mean_reversion": {
-      "total": 38,
+      "total": 39,
       "wins": 7,
-      "win_rate": 18.4,
-      "avg_pnl": -0.5
+      "win_rate": 17.9,
+      "avg_pnl": -0.61
     }
   },
   "by_sector": {
@@ -74,10 +74,10 @@
       "avg_pnl": -0.97
     },
     "زراعة وأغذية": {
-      "total": 78,
+      "total": 79,
       "wins": 8,
-      "win_rate": 10.3,
-      "avg_pnl": -1.21
+      "win_rate": 10.1,
+      "avg_pnl": -1.25
     },
     "مرافق": {
       "total": 8,
@@ -122,10 +122,10 @@
       "avg_pnl": -3.29
     },
     "عقار": {
-      "total": 64,
+      "total": 65,
       "wins": 6,
-      "win_rate": 9.4,
-      "avg_pnl": -1.05
+      "win_rate": 9.2,
+      "avg_pnl": -1.12
     },
     "بنوك": {
       "total": 12,
@@ -154,9 +154,9 @@
   },
   "by_exit_reason": {
     "Stop Hit": {
-      "total": 128,
+      "total": 130,
       "win_rate": 0.0,
-      "avg_pnl": -4.63
+      "avg_pnl": -4.64
     },
     "Max Holding Days Reached": {
       "total": 84,
@@ -181,9 +181,9 @@
   },
   "by_score_bucket": {
     "0-10": {
-      "total": 269,
-      "win_rate": 16.4,
-      "avg_pnl": -0.96
+      "total": 271,
+      "win_rate": 16.2,
+      "avg_pnl": -0.99
     },
     "10-15": {
       "total": 209,
@@ -664,10 +664,10 @@
     },
     {
       "ticker": "4323",
-      "total": 6,
+      "total": 7,
       "wins": 0,
       "win_rate": 0.0,
-      "avg_pnl": -2.23
+      "avg_pnl": -2.71
     },
     {
       "ticker": "4165",
