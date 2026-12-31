@@ -484,3 +484,5 @@ open_date,close_date,ticker,sector,signal_type,score,mtf_aligned,rsi,adx,mfi,vol
 2026-12-28,2026-12-29,8250,تأمين,support_bounce,5.83,2,55.9,21.8,33.7,0.3,1.1,0,,,3.14,0.8,-1.77,1.96,1,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0
 2026-12-25,2026-12-30,4323,عقار,default,7.06,3,62.2,21.9,64.5,1.4,1.02,0,,,3.23,0.8,-5.32,0.27,5,Stop Hit,-5.62,LOSS,0
 2026-12-29,2026-12-30,6004,زراعة وأغذية,mean_reversion,3.94,2,50.4,33.1,17.3,0.3,1.5,0,,0.427,2.66,0.8,-4.82,0.0,1,Stop Hit,-4.72,LOSS,0
+2026-12-29,2026-12-31,6001,زراعة وأغذية,breakout,10.42,2,68.7,25.4,88.7,6.7,1.14,0,,0.582,4.33,0.8,-5.04,1.54,2,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0
+2026-12-29,2026-12-31,1304,بتروكيماويات,breakout,5.65,3,63.6,12.6,76.6,3.7,0.93,0,,0.527,1.81,0.8,-2.72,2.83,2,Breakeven Stop (profit protection),-0.5,BREAKEVEN,0

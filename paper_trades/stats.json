@@ -1,17 +1,17 @@
 {
-  "computed_at": "2026-12-30T02:02:31.195218",
+  "computed_at": "2026-12-31T02:02:58.725356",
   "version": "V9.2.3",
-  "total_trades": 551,
+  "total_trades": 553,
   "active_trades": 10,
   "wins": 85,
-  "losses": 466,
+  "losses": 468,
   "breakeven": 0,
   "win_rate_pct": 15.4,
   "avg_win_pct": 3.82,
   "avg_loss_pct": -1.79,
   "profit_factor": 0.39,
-  "expectancy_pct": -0.925,
-  "total_pnl_pct": -509.51,
+  "expectancy_pct": -0.923,
+  "total_pnl_pct": -510.51,
   "best_trade": {
     "ticker": "4280",
     "pnl": 11.53,
@@ -36,9 +36,9 @@
       "avg_pnl": -0.39
     },
     "breakout": {
-      "total": 253,
+      "total": 255,
       "wins": 39,
-      "win_rate": 15.4,
+      "win_rate": 15.3,
       "avg_pnl": -0.91
     },
     "mean_reversion": {
@@ -56,10 +56,10 @@
       "avg_pnl": -1.26
     },
     "بتروكيماويات": {
-      "total": 126,
+      "total": 127,
       "wins": 20,
-      "win_rate": 15.9,
-      "avg_pnl": -0.8
+      "win_rate": 15.7,
+      "avg_pnl": -0.79
     },
     "صناعية": {
       "total": 40,
@@ -74,10 +74,10 @@
       "avg_pnl": -0.97
     },
     "زراعة وأغذية": {
-      "total": 79,
+      "total": 80,
       "wins": 8,
-      "win_rate": 10.1,
-      "avg_pnl": -1.25
+      "win_rate": 10.0,
+      "avg_pnl": -1.24
     },
     "مرافق": {
       "total": 8,
@@ -174,19 +174,19 @@
       "avg_pnl": 3.55
     },
     "Breakeven Stop (profit protection)": {
-      "total": 284,
+      "total": 286,
       "win_rate": 0.0,
       "avg_pnl": -0.5
     }
   },
   "by_score_bucket": {
     "0-10": {
-      "total": 271,
+      "total": 272,
       "win_rate": 16.2,
       "avg_pnl": -0.99
     },
     "10-15": {
-      "total": 209,
+      "total": 210,
       "win_rate": 12.4,
       "avg_pnl": -0.9
     },
@@ -426,7 +426,7 @@
     },
     {
       "ticker": "1304",
-      "total": 3,
+      "total": 4,
       "wins": 0,
       "win_rate": 0.0,
       "avg_pnl": -0.5
@@ -500,6 +500,13 @@
       "wins": 1,
       "win_rate": 25.0,
       "avg_pnl": 1.18
+    },
+    {
+      "ticker": "6001",
+      "total": 3,
+      "wins": 0,
+      "win_rate": 0.0,
+      "avg_pnl": -0.5
     },
     {
       "ticker": "2090",
