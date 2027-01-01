@@ -1,24 +1,5 @@
 {
-  "fetched_at": "2026-12-31T02:02:33.213279",
-  "sentiments": {
-    "7203": {
-      "sentiment": "neutral",
-      "score": 0.0,
-      "reason": "lexicon (no API)",
-      "headlines": [
-        "الاربعاء .. إدراج وبدء تداول أسهم شركة علم بالرمز 7203 وحدود التذبذب السعرية اليومية +/- 30% - صحيفة مال"
-      ],
-      "news_count": 1
-    },
-    "2010": {
-      "sentiment": "neutral",
-      "score": 0.0,
-      "reason": "lexicon (no API)",
-      "headlines": [
-        "تحليل سهم سابك 2010 لعام 2026: مراجعة الأداء السنوي وأبرز الأحداث المؤثرة وتوقعات الاستثمار في 2027 - Markets.com"
-      ],
-      "news_count": 1
-    }
-  },
-  "news_count": 2
+  "fetched_at": "2027-01-01T02:02:06.185200",
+  "sentiments": {},
+  "news_count": 0
 }

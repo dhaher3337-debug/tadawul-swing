@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-01",
+  "samples_total": 30312,
+  "samples_train": 24249,
+  "samples_test": 6063,
+  "positive_ratio": 0.273,
+  "accuracy": 0.468,
+  "roc_auc": 0.51,
+  "precision": 0.272,
+  "recall": 0.636,
+  "f1": 0.381,
+  "walk_forward": {
+    "n_folds_run": 3,
+    "avg_accuracy_out": 0.52,
+    "avg_accuracy_in": 0.621,
+    "avg_roc_auc_out": 0.562,
+    "avg_roc_auc_in": 0.673,
+    "avg_precision_out": 0.298,
+    "avg_recall_out": 0.552,
+    "avg_f1_out": 0.372,
+    "fold_details": [
+      {
+        "fold": 0,
+        "train_size": 7578,
+        "test_size": 7578,
+        "accuracy_out": 0.549,
+        "accuracy_in": 0.641,
+        "roc_auc_out": 0.529,
+        "roc_auc_in": 0.706,
+        "precision_out": 0.315,
+        "recall_out": 0.445,
+        "f1_out": 0.369,
+        "positive_ratio_train": 0.276
+      },
+      {
+        "fold": 1,
+        "train_size": 15156,
+        "test_size": 7578,
+        "accuracy_out": 0.456,
+        "accuracy_in": 0.611,
+        "roc_auc_out": 0.624,
+        "roc_auc_in": 0.662,
+        "precision_out": 0.244,
+        "recall_out": 0.792,
+        "f1_out": 0.373,
+        "positive_ratio_train": 0.286
+      },
+      {
+        "fold": 2,
+        "train_size": 22734,
+        "test_size": 7578,
+        "accuracy_out": 0.555,
+        "accuracy_in": 0.612,
+        "roc_auc_out": 0.534,
+        "roc_auc_in": 0.651,
+        "precision_out": 0.336,
+        "recall_out": 0.419,
+        "f1_out": 0.373,
+        "positive_ratio_train": 0.259
+      }
+    ],
+    "overfit_gap": 0.111,
+    "is_overfit": false
+  },
+  "trustability": {
+    "trust_level": "trusted",
+    "use_ml_probability": true,
+    "auc_out_of_sample": 0.562,
+    "sample_count": 30312,
+    "overfit_gap": 0.111,
+    "is_overfit": false,
+    "reasons": [
+      "AUC=0.562, samples=30312, no overfit detected"
+    ],
+    "date": "2027-01-01"
+  },
+  "version": "V9.2.3"
+}

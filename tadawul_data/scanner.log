@@ -4333,3 +4333,32 @@
 2026-12-31 02:02:56,767 [INFO] Universe snapshot: 180 صف → snapshot_2026-12-31.jsonl
 2026-12-31 02:02:57,292 [INFO] loaded 17 sector flows for filtering
 2026-12-31 02:02:57,292 [INFO] relative score floor (p75) = 4.68
+2027-01-01 02:01:32,603 [INFO] evaluate_universe: {'evaluated': 180, 'still_pending': 578, 'files_updated': 1}
+2027-01-01 02:01:34,067 [INFO] rebuild_ml_from_universe: {'rows': 30312, 'written': True, 'base_hit_rate_pct': 27.3, 'date_range': '2026-05-10 → 2026-12-28', 'rebuilt_at': '2027-01-01 02:01'}
+2027-01-01 02:01:38,200 [INFO] ML trustability: trusted | use_probability=True
+2027-01-01 02:01:38,308 [INFO] ML model trained V9.2.3: WF_AUC_out=0.562, InSample_AUC=0.51, trust=trusted
+2027-01-01 02:01:38,473 [ERROR] $CL=F: possibly delisted; no price data found  (period=5d)
+2027-01-01 02:01:38,473 [ERROR] 
+1 Failed download:
+2027-01-01 02:01:38,474 [ERROR] ['CL=F']: possibly delisted; no price data found  (period=5d)
+2027-01-01 02:01:38,604 [ERROR] $GC=F: possibly delisted; no price data found  (period=5d)
+2027-01-01 02:01:38,605 [ERROR] 
+1 Failed download:
+2027-01-01 02:01:38,605 [ERROR] ['GC=F']: possibly delisted; no price data found  (period=5d)
+2027-01-01 02:01:50,302 [INFO] Fetching fresh news...
+2027-01-01 02:01:50,302 [INFO] Fetching: https://www.argaam.com/ar/rss/saudi
+2027-01-01 02:01:50,490 [INFO] Fetching: https://www.argaam.com/ar/rss/tasi
+2027-01-01 02:01:50,520 [INFO] Fetching: https://www.argaam.com/en/rss/saudi
+2027-01-01 02:01:50,548 [WARNING] Argaam رجع 0 خبر — التحويل للمصادر الاحتياطية
+2027-01-01 02:01:50,548 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20...
+2027-01-01 02:01:56,459 [WARNING] fetch فشل بعد 3 محاولات: https://news.google.com/rss/search?q=%D8%AA%D8%AF%D8%A7%D9%88%D9%84%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20%D8%A3%D8%B3%D9%87%D9%85&hl=ar&gl=SA&ceid=SA:ar → HTTP Error 429: Too Many Requests
+2027-01-01 02:01:56,459 [INFO] Fetching (fallback): https://news.google.com/rss/search?q=%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD%20...
+2027-01-01 02:01:56,873 [INFO]   → 69 خبر
+2027-01-01 02:01:57,373 [INFO] Fetching (fallback): https://www.maaal.com/feed...
+2027-01-01 02:02:06,184 [WARNING] fetch فشل بعد 3 محاولات: https://www.maaal.com/feed → HTTP Error 404: Not Found
+2027-01-01 02:02:06,184 [INFO] أخبار ذات صلة: 0
+2027-01-01 02:02:06,185 [WARNING] No news fetched — returning empty sentiment
+2027-01-01 02:02:06,185 [INFO] Using cached earnings (196 tickers)
+2027-01-01 02:02:39,983 [INFO] Universe snapshot: 180 صف → snapshot_2027-01-01.jsonl
+2027-01-01 02:02:40,553 [INFO] loaded 17 sector flows for filtering
+2027-01-01 02:02:40,553 [INFO] relative score floor (p75) = 10.13
